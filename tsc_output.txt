@@ -1,0 +1,12 @@
+﻿lib/knowledgeBase/backend.ts(51,31): error TS1127: Invalid character.
+lib/knowledgeBase/backend.ts(51,32): error TS1136: Property assignment expected.
+lib/knowledgeBase/backend.ts(141,1): error TS1160: Unterminated template literal.
+lib/knowledgeBase/database.ts(51,31): error TS1127: Invalid character.
+lib/knowledgeBase/database.ts(51,32): error TS1136: Property assignment expected.
+lib/knowledgeBase/database.ts(183,1): error TS1160: Unterminated template literal.
+lib/knowledgeBase/devops.ts(112,31): error TS1127: Invalid character.
+lib/knowledgeBase/devops.ts(112,32): error TS1136: Property assignment expected.
+lib/knowledgeBase/devops.ts(227,1): error TS1160: Unterminated template literal.
+lib/knowledgeBase/frontend.ts(51,31): error TS1127: Invalid character.
+lib/knowledgeBase/frontend.ts(51,32): error TS1136: Property assignment expected.
+lib/knowledgeBase/frontend.ts(137,1): error TS1160: Unterminated template literal.
